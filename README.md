@@ -1,4 +1,4 @@
-# 🦞 小龙虾智能助手
+# 🦞 小龙虾自我学习、反思skill
 
 <div align="center">
 
