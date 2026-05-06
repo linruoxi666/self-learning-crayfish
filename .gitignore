@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 知识库文件（可选）
+# 如果想保留学习记录，注释掉下面这行
+# crayfish_knowledge.json
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 环境
+.env
+venv/
+env/
